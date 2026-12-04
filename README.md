@@ -1,9 +1,15 @@
-# Angry Birds style game
+An offline platform that brings together a collection of 2D mini-games developed using Unity and C#.
 
-![Angry Birds style game](https://i.ibb.co/fQBKr9M/K-pkiv-g-s.png)
+The project includes several games with different gameplay mechanics, characters, environments, and challenges:
 
-An effort to replicate some of the levels and relevant mechanisms of Rovio's famous Angry Birds game, built in Unity game engine. Source code is provided for educational purposes.
+Angry Birds – a physics-based game featuring slingshot mechanics, destructible structures, and level-based gameplay.
 
-### Assets
+Ruby – a 2D adventure game with character movement, enemies, health management, and collectible items.
 
-Graphics: all sprites and graphic elements are upscaled versions of the original pc clients files and some of the newest phone version
+Ducko – a 2D game with character control, enemies, and health mechanics.
+
+SugarLand – a separate themed game environment.
+
+Runner – a 2D endless-runner-style game featuring obstacles, player movement, and scrolling environments.
+
+The platform is designed to provide access to different games through a unified offline experience.
